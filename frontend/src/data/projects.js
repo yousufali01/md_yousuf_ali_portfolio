@@ -4,6 +4,7 @@ import fitlogImg from "../assets/projects/fitlog.svg";
 import banglaNews24Img from "../assets/projects/bangla-news-24.png";
 import wedplanImg from "../assets/projects/wedplan.png";
 import sinoverseImg from "../assets/projects/sinoverse.png";
+import bookNookImg from "../assets/projects/booknook.png";
 
 export const projects = [
   {

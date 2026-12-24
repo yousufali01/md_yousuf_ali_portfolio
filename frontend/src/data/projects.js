@@ -37,14 +37,14 @@ export const projects = [
     targetUsers:
       "Buyers looking for digital products, independent sellers and creators, and marketplace administrators.",
     description:
-      "A full-stack digital product marketplace where users can explore, purchase, and sell digital products. Features include buyer, seller, and admin roles, authentication, product management, dashboards, reviews, and Stripe payment integration.",
+      "Flagship full-stack digital product marketplace enabling users to discover, purchase, and sell digital goods. Features Buyer, Seller, and Admin RBAC, Better Auth & JWT security, seller application management, order tracking, product reviews and ratings, dedicated role-based dashboards, and Stripe payment integration.",
     keyFeatures: [
-      "Explore and purchase digital products as a buyer",
-      "Sell digital products with seller-side product management",
-      "Separate buyer, seller, and admin roles with dedicated dashboards",
-      "Authentication with Better Auth and JWT",
-      "Product reviews",
-      "Stripe payment integration"
+      "Multi-Role Authentication (Buyer, Seller, Admin) with Better Auth, JWT & RBAC",
+      "Digital Product Management, Publishing, Discovery, Search & Browsing",
+      "Seller Application and Management System with Dedicated Role-Based Dashboards",
+      "Secure Stripe Payment Integration with Order & Purchase Management",
+      "User Reviews and Ratings for Marketplace Trust",
+      "Responsive, Modern UI with shadcn/ui, Tailwind CSS & RESTful Express/MongoDB API"
     ]
   },
   {
@@ -112,28 +112,27 @@ export const projects = [
     githubServer: "https://github.com/yousufali01/WedPlan_Server",
     githubVerified: true,
     technologies: [
-      "React.js",
-      "Node.js",
+      "Next.js",
+      "TypeScript",
       "Express.js",
       "MongoDB",
-      "Tailwind CSS",
-      "RESTful API",
-      "JWT Authentication",
-      "Vercel"
+      "Better Auth",
+      "JWT",
+      "Stripe"
     ],
     purpose:
       "Simplifies wedding event planning and vendor hiring by connecting couples with trusted photographers, venues, caterers, and decor specialists through an end-to-end booking ecosystem.",
     targetUsers:
       "Engaged couples, wedding event coordinators, banquet hall managers, photographers, and independent event service providers.",
     description:
-      "WedPlan is a production-ready, full-stack wedding planning and vendor booking platform engineered with a decoupled frontend client and a scalable backend server. The platform empowers couples to explore curated wedding service categories, inspect vendor portfolios, review pricing packages, and initiate bookings. It features a comprehensive administrative control panel allowing event operators to oversee vendor catalogs, manage service categories, and handle customer bookings.",
+      "Major full-stack wedding service marketplace connecting customers with wedding vendors. Features Google and Email authentication with JWT, vendor discovery, service listings, portfolio and booking management, image uploads, dedicated Customer/Vendor dashboards, admin tools, and Stripe monthly/yearly subscription plans.",
     keyFeatures: [
-      "Comprehensive Wedding Services Directory across Venues, Photography, Catering, Decoration, and Bridal Styling",
-      "Full-Stack Decoupled Architecture with dedicated React client on Vercel and Express/MongoDB backend API",
-      "Integrated Administrative Dashboard for curating vendor listings, categorizing packages, and managing inquiries",
-      "Luxury Aesthetic UI/UX designed with responsive dark emerald styling, smooth interactions, and golden accents",
-      "Secure Client-Server Communication with RESTful endpoints and authenticated administration workflows",
-      "Curated 'How It Works' & Testimonials pipeline providing social proof and guidance for couples"
+      "Customer and Vendor Role Management with Google & Email Authentication (Better Auth & JWT)",
+      "Wedding Vendor Discovery, Service Listings, and Vendor Portfolio Management",
+      "Booking and Reservation Management with Dedicated Customer & Vendor Dashboards",
+      "Stripe Subscription Payment Integration supporting Monthly and Yearly Plans",
+      "Admin Management Functionality and Image Upload Integration",
+      "Responsive User Interface backed by RESTful API and MongoDB Database"
     ],
     challenges: [
       "Architecting a clean client-server data flow separating consumer booking interfaces from administrative management operations",

@@ -26,33 +26,33 @@ const Resume = () => {
       id: "pixelmart",
       title: "1. PixelMart — Digital Product Marketplace",
       description:
-        "A full-stack digital product marketplace where users can explore, purchase, and sell digital products.",
+        "Flagship full-stack digital product marketplace for discovering, buying, and selling digital goods with role-based access control and Stripe payments.",
       techStack:
         "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Mongoose, Better Auth, JWT, Stripe",
       live: "https://pixelmartclient.vercel.app/",
       client: "https://github.com/yousufali01/pixelmart-client",
       server: "https://github.com/yousufali01/pixelmart-server",
       bullets: [
-        "Built buyer, seller, and admin roles with authentication and dedicated dashboards.",
-        "Implemented product management and product reviews.",
-        "Integrated Stripe for payments.",
+        "Implemented multi-role authentication (Buyer, Seller, Admin) with Better Auth, JWT, and RBAC.",
+        "Built digital product publishing, discovery, search, seller applications, and dedicated role dashboards.",
+        "Integrated Stripe payments, order/purchase management, and user reviews and ratings.",
       ],
     },
     {
       id: "wedplan",
       title: "2. WedPlan — Wedding Planning & Vendor Management Platform",
       description:
-        "A full-stack wedding planning platform that helps couples explore services, view vendor portfolios, and manage bookings.",
+        "Full-stack wedding service marketplace connecting customers with vendors for service discovery, portfolios, bookings, and subscription billing.",
       techStack:
-        "Next.js, React.js, TypeScript, Tailwind CSS, shadcn/ui, Node.js, Express.js, MongoDB, Better Auth, Stripe, REST API",
+        "Next.js, TypeScript, Express.js, MongoDB, Better Auth, JWT, Stripe",
       live: "https://wedplan-client-rho.vercel.app/",
       client: "https://github.com/yousufali01/WedPlan_Client",
       server: "https://github.com/yousufali01/WedPlan_Server",
       bullets: [
-        "Browse categorized wedding services across venues, photography, catering, and decor.",
-        "Implemented decoupled client-server architecture with secure RESTful endpoints and JWT authentication.",
-        "Built an administrative management dashboard to oversee vendor listings, categories, and customer requests.",
-        "Responsive luxury-themed user interface with service discovery and client inquiry workflows.",
+        "Implemented Customer and Vendor role management with Google/Email authentication and JWT.",
+        "Built vendor discovery, service listings, portfolio management, image uploads, and booking workflows.",
+        "Developed Customer, Vendor, and Admin dashboards with RESTful Express/MongoDB API integration.",
+        "Integrated Stripe subscription payments supporting monthly and yearly vendor plans.",
       ],
     },
     {

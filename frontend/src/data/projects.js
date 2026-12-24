@@ -30,7 +30,7 @@ export const projects = [
       "Mongoose",
       "Better Auth",
       "JWT",
-      "Stripe"
+      "Stripe",
     ],
     purpose:
       "Gives creators a place to sell digital products and gives buyers a single place to explore and purchase them, with separate buyer, seller, and admin experiences.",
@@ -44,14 +44,15 @@ export const projects = [
       "Seller Application and Management System with Dedicated Role-Based Dashboards",
       "Secure Stripe Payment Integration with Order & Purchase Management",
       "User Reviews and Ratings for Marketplace Trust",
-      "Responsive, Modern UI with shadcn/ui, Tailwind CSS & RESTful Express/MongoDB API"
-    ]
+      "Responsive, Modern UI with shadcn/ui, Tailwind CSS & RESTful Express/MongoDB API",
+    ],
   },
   {
     id: 1,
     slug: "silent-talk",
     title: "Silent Talk — Universal Sign Language",
-    subtitle: "Universal Assistive Communication for Deaf, Blind & Non-Disabled People",
+    subtitle:
+      "Universal Assistive Communication for Deaf, Blind & Non-Disabled People",
     category: "Assistive Tech & Universal Accessibility",
     featured: true,
     award: "UIU Hack Day 2026 Champion & Best Idea Award",
@@ -69,7 +70,7 @@ export const projects = [
       "SpeechSynthesis (Text-to-Speech)",
       "Tailwind CSS",
       "Assistive UX Design",
-      "Netlify"
+      "Netlify",
     ],
     purpose:
       "Eliminates systemic communication barriers by enabling intuitive, tri-directional conversation between deaf, blind, and non-disabled individuals without requiring prior sign language knowledge.",
@@ -84,24 +85,25 @@ export const projects = [
       "Text-to-Speech (TTS) Audio Playback bridging non-verbal symbol sentences to spoken words",
       "Emotion-Color Coding (Red, Orange, Yellow, Blue, Green) to convey urgency, sentiment, and emotional tone",
       "High-Contrast Accessible Dark Theme with secret mode toggle and optimized tap targets",
-      "Cloud Deployment on Netlify with verified real-time browser audio APIs"
+      "Cloud Deployment on Netlify with verified real-time browser audio APIs",
     ],
     challenges: [
       "Architecting a seamless bidirectional state flow between non-verbal symbol selections and natural-sounding speech synthesis",
       "Managing cross-browser Web Speech API permissions, microphone states, and recognition lifecycles under hackathon time limits",
-      "Designing an ultra-accessible cognitive UI layout suitable for emergency situations where users cannot type or hear"
+      "Designing an ultra-accessible cognitive UI layout suitable for emergency situations where users cannot type or hear",
     ],
     future: [
       "Computer-vision sign language gesture detection using webcam and MediaPipe hands",
       "Offline progressive web app (PWA) caching for critical emergency use in network dead-zones",
-      "Multi-language and local Bangla sign dialect expansion with localized voice models"
-    ]
+      "Multi-language and local Bangla sign dialect expansion with localized voice models",
+    ],
   },
   {
     id: 5,
     slug: "wedplan",
     title: "WedPlan — Complete Wedding Planning & Vendor Management Platform",
-    subtitle: "Full-Stack Wedding Event Planning, Vendor Directory & Service Booking System",
+    subtitle:
+      "Full-Stack Wedding Event Planning, Vendor Directory & Service Booking System",
     category: "Full-Stack Web Application (MERN)",
     featured: true,
     image: wedplanImg,
@@ -118,7 +120,7 @@ export const projects = [
       "MongoDB",
       "Better Auth",
       "JWT",
-      "Stripe"
+      "Stripe",
     ],
     purpose:
       "Simplifies wedding event planning and vendor hiring by connecting couples with trusted photographers, venues, caterers, and decor specialists through an end-to-end booking ecosystem.",
@@ -132,24 +134,25 @@ export const projects = [
       "Booking and Reservation Management with Dedicated Customer & Vendor Dashboards",
       "Stripe Subscription Payment Integration supporting Monthly and Yearly Plans",
       "Admin Management Functionality and Image Upload Integration",
-      "Responsive User Interface backed by RESTful API and MongoDB Database"
+      "Responsive User Interface backed by RESTful API and MongoDB Database",
     ],
     challenges: [
       "Architecting a clean client-server data flow separating consumer booking interfaces from administrative management operations",
       "Designing a high-conversion luxury visual theme optimized for media-heavy photography portfolios without layout shifts",
-      "Structuring modular RESTful API endpoints for flexible category and service filtering"
+      "Structuring modular RESTful API endpoints for flexible category and service filtering",
     ],
     future: [
       "Interactive wedding budget estimator and guest RSVP tracker",
       "Direct vendor messaging and appointment scheduling calendar",
-      "Integrated online payment gateway processing (SSLCommerz / Stripe)"
-    ]
+      "Integrated online payment gateway processing (SSLCommerz / Stripe)",
+    ],
   },
   {
     id: 6,
     slug: "sinoverse",
     title: "SinoVerse BD — Direct Import Chinese Gadgets & E-Commerce Platform",
-    subtitle: "Direct-from-Factory Chinese Problem-Solving Gadgets Marketplace with Admin Dashboard",
+    subtitle:
+      "Direct-from-Factory Chinese Problem-Solving Gadgets Marketplace with Admin Dashboard",
     category: "E-Commerce & Digital Commerce",
     featured: true,
     image: sinoverseImg,
@@ -164,7 +167,7 @@ export const projects = [
       "Context API",
       "REST API",
       "Responsive Design",
-      "Netlify"
+      "Netlify",
     ],
     purpose:
       "Bridges Bangladeshi consumers directly with authentic factory-sourced Chinese problem-solving smart gadgets, eliminating middlemen markup with cash-on-delivery convenience.",
@@ -178,27 +181,28 @@ export const projects = [
       "Localized Bangla E-Commerce Experience with nationwide Cash on Delivery and 24/7 customer support trust badges",
       "Trending Imports Carousel highlighting top running unique gadget utilities",
       "Interactive Shopping Cart with real-time item counter, pricing summation, and direct checkout actions",
-      "High-Performance Netlify Cloud Deployment ensuring instant page response times across mobile networks"
+      "High-Performance Netlify Cloud Deployment ensuring instant page response times across mobile networks",
     ],
     challenges: [
       "Developing a culturally resonant e-commerce interface with clear Bangla typographic hierarchy and trust indicators",
       "Managing seamless shopping cart states and fast client-side navigation without performance bottlenecks",
-      "Ensuring robust mobile-first responsive layouts for dense product catalogs on varying screen sizes"
+      "Ensuring robust mobile-first responsive layouts for dense product catalogs on varying screen sizes",
     ],
     future: [
       "Direct Pathao / Steadfast courier delivery API integration for automated order shipment tracking",
       "bKash & Nagad instant mobile financial service (MFS) payment gateway integration",
-      "Automated supplier stock synchronization and inventory shortage alerts"
-    ]
+      "Automated supplier stock synchronization and inventory shortage alerts",
+    ],
   },
   {
     id: 7,
     slug: "booknook",
     title: "BookNook — Online Library Management Platform",
-    subtitle: "Full-Stack Library Management Platform for Readers & Book Borrowing",
+    subtitle:
+      "Full-Stack Library Management Platform for Readers & Book Borrowing",
     category: "Full-Stack Web Application",
     featured: true,
-    image: wedplanImg, // Fallback preview
+    image: bookNookImg, // Fallback preview
     live: "https://booknook-client-psi.vercel.app/",
     liveVerified: true,
     github: "https://github.com/yousufali01/BookNook-Client",
@@ -213,7 +217,7 @@ export const projects = [
       "Better Auth",
       "JWT",
       "Tailwind CSS",
-      "Vercel"
+      "Vercel",
     ],
     purpose:
       "A full-stack library platform that helps readers explore books, view book information, and manage personal borrowing records.",
@@ -225,18 +229,18 @@ export const projects = [
       "Browse the book collection and view individual book details",
       "Register and sign in to access authenticated features and personal borrowing logs",
       "Borrow books and review personal borrowing records",
-      "Manage book records through create, update and delete operations"
+      "Manage book records through create, update and delete operations",
     ],
     challenges: [
       "Implementing role-based authentication and secure session tokens with Better Auth and JWT",
       "Ensuring atomic updates to book inventory counts when books are borrowed or returned",
-      "Designing an intuitive responsive catalog interface with fast client-side filtering"
+      "Designing an intuitive responsive catalog interface with fast client-side filtering",
     ],
     future: [
       "Automated email notifications for upcoming book return due dates",
       "Community reader reviews and five-star rating systems",
-      "Barcode / ISBN scanner integration for rapid book cataloging"
-    ]
+      "Barcode / ISBN scanner integration for rapid book cataloging",
+    ],
   },
   {
     id: 2,
@@ -256,7 +260,7 @@ export const projects = [
       "Tailwind CSS",
       "daisyUI",
       "JavaScript (ES6+)",
-      "Vercel"
+      "Vercel",
     ],
     purpose:
       "Provides transparent daily market rates for essential household commodities across Bangladesh, mitigating price uncertainty for everyday grocery shoppers.",
@@ -269,18 +273,18 @@ export const projects = [
       "Categorized Browsing across 8+ essential commodity sections (চাল, ডাল, তেল, সবজি, মাছ, মাংস, ডিম-দুধ, মসলা)",
       "Instant Market Search & Filter for rapid product and commodity lookup",
       "Clean UI featuring localized Bangla typography and daisyUI component elements",
-      "Vercel cloud deployment with optimized server-side rendering and asset delivery"
+      "Vercel cloud deployment with optimized server-side rendering and asset delivery",
     ],
     challenges: [
       "Rendering crisp Bangla typography with proper font fallbacks across diverse browser engines",
       "Creating an infinitely scrolling horizontal live price ticker without stutter or high CPU usage",
-      "Ensuring fluid mobile responsiveness for dense price and category tables on budget smartphones"
+      "Ensuring fluid mobile responsiveness for dense price and category tables on budget smartphones",
     ],
     future: [
       "Historical price analytics charts to observe seasonal inflation trends over 30 and 90 days",
       "User SMS or Web-push price alerts when targeted commodities drop below specified thresholds",
-      "Crowdsourced consumer price feedback and community market verification"
-    ]
+      "Crowdsourced consumer price feedback and community market verification",
+    ],
   },
   {
     id: 3,
@@ -300,7 +304,7 @@ export const projects = [
       "Tailwind CSS",
       "Lucide Icons",
       "Context API",
-      "Vercel"
+      "Vercel",
     ],
     purpose:
       "Empowers gym-goers and fitness enthusiasts to plan, structure, and track their workout regimens with a distraction-free, high-contrast dark fitness companion.",
@@ -313,18 +317,18 @@ export const projects = [
       "Interactive Multi-criteria Sorting by Duration, Estimated Calories, and Community Rating",
       "Custom 'My Plan' builder with real-time saved workout state counter in the navigation bar",
       "Detailed step-by-step lift instructions, equipment requirements, and rep/set recommendations",
-      "High-contrast dark aesthetic (#0A0A0A) with electric lime accents (#CCFF00) optimized for gym floor use"
+      "High-contrast dark aesthetic (#0A0A0A) with electric lime accents (#CCFF00) optimized for gym floor use",
     ],
     challenges: [
       "Managing persistent state between the global workout library and user's 'My Plan' session with Context API",
       "Designing responsive high-contrast cards that remain clearly readable under harsh gym lighting",
-      "Structuring multi-attribute sorting (duration, calories, rating) without client-side UI lag"
+      "Structuring multi-attribute sorting (duration, calories, rating) without client-side UI lag",
     ],
     future: [
       "Rest timer integration with audio cues between active exercise sets",
       "Interactive video demonstrations for complex compound lift mechanics",
-      "Exportable routine summary and weekly progressive overload analytics"
-    ]
+      "Exportable routine summary and weekly progressive overload analytics",
+    ],
   },
   {
     id: 4,
@@ -344,7 +348,7 @@ export const projects = [
       "Tailwind CSS",
       "REST API",
       "JavaScript (ES6+)",
-      "Vercel"
+      "Vercel",
     ],
     purpose:
       "Delivers timely, categorized Bangla news updates and breaking bulletins with an intuitive, distraction-free digital newspaper reading experience.",
@@ -357,23 +361,29 @@ export const projects = [
       "Categorized News Exploration across Politics (রাজনীতি), World (বিশ্ব), Economy (অর্থনীতি), Health & Tech",
       "Lead Story Feature with high-resolution journalism imagery, reporter attribution, and timestamps",
       "Top 10 Most-Read Articles ranking sidebar (সর্বাধিক পঠিত) with instant story navigation",
-      "Curated Editor's Choice Grid (নির্বাচিত খবর) with accessible Bangla typography"
+      "Curated Editor's Choice Grid (নির্বাচিত খবর) with accessible Bangla typography",
     ],
     challenges: [
       "Optimizing editorial image loading performance and layout shifts (CLS) on mobile connections",
       "Implementing an accessible, non-intrusive animated breaking news ticker bar",
-      "Structuring modular article components for rapid CMS or REST API pluggability"
+      "Structuring modular article components for rapid CMS or REST API pluggability",
     ],
     future: [
       "Headless CMS integration (e.g. Sanity or Strapi) for real-time editorial publishing",
       "Text-to-speech Bangla audio news reader for hands-free listening",
-      "Dark mode reader toggle with adjustable font scaling"
-    ]
-  }
+      "Dark mode reader toggle with adjustable font scaling",
+    ],
+  },
 ];
 
 // Display order: featured projects first, remaining projects keep their existing order.
-const displayOrder = ["pixelmart", "wedplan", "booknook", "bazar-dor", "silent-talk"];
+const displayOrder = [
+  "pixelmart",
+  "wedplan",
+  "booknook",
+  "bazar-dor",
+  "silent-talk",
+];
 const rank = (p) => {
   const i = displayOrder.indexOf(p.slug);
   return i === -1 ? displayOrder.length : i;

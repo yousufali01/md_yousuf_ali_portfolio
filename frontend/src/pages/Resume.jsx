@@ -27,15 +27,28 @@ const Resume = () => {
       title: "1. PixelMart — Digital Product Marketplace",
       description:
         "Flagship full-stack digital product marketplace for discovering, buying, and selling digital goods with role-based access control and Stripe payments.",
-      techStack:
-        "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Mongoose, Better Auth, JWT, Stripe",
+      techStack: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "Better Auth",
+        "JWT",
+        "Stripe",
+      ],
       live: "https://pixelmartclient.vercel.app/",
       client: "https://github.com/yousufali01/pixelmart-client",
       server: "https://github.com/yousufali01/pixelmart-server",
-      bullets: [
-        "Implemented multi-role authentication (Buyer, Seller, Admin) with Better Auth, JWT, and RBAC.",
-        "Built digital product publishing, discovery, search, seller applications, and dedicated role dashboards.",
-        "Integrated Stripe payments, order/purchase management, and user reviews and ratings.",
+      keyFeatures: [
+        "Multi-role authentication (Buyer, Seller, Admin) with Better Auth, JWT & RBAC.",
+        "Digital product publishing, discovery, search, and category browsing.",
+        "Seller application workflow with dedicated role-based dashboards.",
+        "Secure Stripe checkout with order and purchase management.",
+        "User reviews and ratings to build marketplace trust.",
+        "Admin moderation tools for users, products, and orders.",
       ],
     },
     {
@@ -43,46 +56,76 @@ const Resume = () => {
       title: "2. WedPlan — Wedding Planning & Vendor Management Platform",
       description:
         "Full-stack wedding service marketplace connecting customers with vendors for service discovery, portfolios, bookings, and subscription billing.",
-      techStack:
-        "Next.js, TypeScript, Express.js, MongoDB, Better Auth, JWT, Stripe",
+      techStack: [
+        "Next.js",
+        "TypeScript",
+        "Express.js",
+        "MongoDB",
+        "Better Auth",
+        "JWT",
+        "Stripe",
+      ],
       live: "https://wedplan-client-rho.vercel.app/",
       client: "https://github.com/yousufali01/WedPlan_Client",
       server: "https://github.com/yousufali01/WedPlan_Server",
-      bullets: [
-        "Implemented Customer and Vendor role management with Google/Email authentication and JWT.",
-        "Built vendor discovery, service listings, portfolio management, image uploads, and booking workflows.",
-        "Developed Customer, Vendor, and Admin dashboards with RESTful Express/MongoDB API integration.",
-        "Integrated Stripe subscription payments supporting monthly and yearly vendor plans.",
+      keyFeatures: [
+        "Customer and Vendor roles with Google/Email authentication and JWT sessions.",
+        "Vendor discovery, service listings, and portfolio management.",
+        "Booking and reservation workflow with dedicated customer & vendor dashboards.",
+        "Stripe subscription payments supporting monthly and yearly vendor plans.",
+        "Admin management panel with image upload integration.",
+        "Responsive user interface powered by RESTful Express & MongoDB APIs.",
       ],
     },
     {
       id: "booknook",
       title: "3. BookNook — Online Library Management Platform",
       description:
-        "A full-stack library platform that helps readers explore books, view book information and manage borrowing activity.",
-      techStack:
-        "Next.js, React.js, TypeScript, Node.js, Express.js, MongoDB, Better Auth, JWT, REST API",
+        "A full-stack library platform that helps readers explore books, view book information, and manage borrowing activity.",
+      techStack: [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Better Auth",
+        "JWT",
+        "REST API",
+      ],
       live: "https://booknook-client-psi.vercel.app/",
       client: "https://github.com/yousufali01/BookNook-Client",
       server: "https://github.com/yousufali01/BookNook-Server",
-      bullets: [
-        "Browse the book collection and view individual book details.",
-        "Register and sign in to access authenticated features and manage personal borrowing records.",
-        "Manage book records through create, update and delete operations.",
+      keyFeatures: [
+        "Browse a categorized book collection with detailed book views.",
+        "Secure registration and login using Better Auth and JWT sessions.",
+        "Borrow books and track personal borrowing history.",
+        "Full CRUD book management with create, update, and delete operations.",
+        "Responsive catalog interface with fast client-side filtering.",
       ],
     },
     {
       id: "bazar-dor",
-      title: "4. Bazar-Dor — E-commerce Web Application",
+      title: "4. Bazar-Dor — Daily Grocery Market Price Tracker",
       description:
-        "An e-commerce application featuring category-based product discovery and API-driven product listings.",
-      techStack:
-        "Next.js, React.js, TypeScript, Tailwind CSS, DaisyUI, Better Auth, MongoDB, REST API",
+        "A Bangla-first web application that tracks daily grocery market prices with category browsing, live price change indicators, and instant search.",
+      techStack: [
+        "Next.js",
+        "React.js",
+        "Tailwind CSS",
+        "daisyUI",
+        "JavaScript (ES6+)",
+        "REST API",
+        "Vercel",
+      ],
       live: "https://bazar-dor-three-xi.vercel.app/",
       github: "https://github.com/yousufali01/Bazar-Dor",
-      bullets: [
-        "Explore products through category-based browsing and load data from external APIs.",
-        "Navigate a responsive shopping interface built with reusable modular components.",
+      keyFeatures: [
+        "Live daily price ticker with percentage increase/decrease indicators.",
+        "Category-based browsing across 8+ essential commodity sections.",
+        "Instant market search and commodity filtering.",
+        "Bangla-first responsive UI built with reusable daisyUI components.",
+        "REST API-driven data with optimized Vercel deployment.",
       ],
     },
   ];
@@ -123,7 +166,7 @@ const Resume = () => {
       {/* Main Resume Sheet */}
       <div className="max-w-4xl mx-auto bg-[#0f172a] rounded-3xl shadow-2xl border border-slate-800 p-8 sm:p-12 print:bg-white print:text-black print:shadow-none print:border-none print:p-0 print:rounded-none">
         {/* Header Section */}
-        <header className="border-b border-slate-800 print:border-gray-300 pb-6 mb-6">
+        <div className="border-b border-slate-800 print:border-gray-300 pb-6 mb-6 print:pb-3 print:mb-3">
           <div className="flex flex-col sm:flex-row items-center sm:items-start justify-between gap-6">
             <div className="space-y-1.5 text-center sm:text-left flex-1">
               <h1 className="text-3xl sm:text-4xl font-black text-white print:text-black tracking-tight uppercase">
@@ -207,10 +250,10 @@ const Resume = () => {
               <span>LinkedIn</span>
             </a>
           </div>
-        </header>
+        </div>
 
         {/* Section: Career Objective */}
-        <section className="mb-6">
+        <section className="mb-6 print:mb-3">
           <h2 className="text-xs sm:text-sm font-bold text-white print:text-black uppercase tracking-wider border-b border-slate-700 print:border-gray-400 pb-1.5 mb-2.5">
             Career Objective
           </h2>
@@ -220,7 +263,7 @@ const Resume = () => {
         </section>
 
         {/* Section: Skills */}
-        <section className="mb-6">
+        <section className="mb-6 print:mb-3">
           <h2 className="text-xs sm:text-sm font-bold text-white print:text-black uppercase tracking-wider border-b border-slate-700 print:border-gray-400 pb-1.5 mb-2.5">
             Skills
           </h2>
@@ -249,30 +292,40 @@ const Resume = () => {
         </section>
 
         {/* Section: Projects */}
-        <section className="mb-6">
+        <section className="mb-6 print:mb-3">
           <h2 className="text-xs sm:text-sm font-bold text-white print:text-black uppercase tracking-wider border-b border-slate-700 print:border-gray-400 pb-1.5 mb-3">
             Projects
           </h2>
 
-          <div className="space-y-4">
+          <div className="space-y-4 print:space-y-2">
             {resumeProjects.map((proj) => (
-              <div key={proj.id} className="space-y-1">
-                <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
-                  <h3 className="text-sm sm:text-base font-bold text-white print:text-black">
-                    {proj.title}
-                  </h3>
-                </div>
+              <div
+                key={proj.id}
+                className="rounded-xl border border-slate-800 print:border-gray-300 bg-slate-900/50 print:bg-white p-4 print:p-2 space-y-2 print:space-y-1 break-inside-avoid print:break-inside-auto"
+              >
+                <h3 className="text-sm sm:text-base font-bold text-white print:text-black">
+                  {proj.title}
+                </h3>
 
-                <p className="text-xs sm:text-sm text-slate-300 print:text-gray-800 pl-3">
+                <p className="text-xs sm:text-sm text-slate-300 print:text-gray-800 leading-relaxed">
                   {proj.description}
                 </p>
 
-                <p className="text-xs text-slate-400 print:text-gray-700 pl-3">
-                  <strong className="text-slate-300 print:text-black">Tech Stack: </strong>
-                  <span className="italic">{proj.techStack}</span>
-                </p>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400 print:text-blue-700 mr-1">
+                    Tech Stack:
+                  </span>
+                  {proj.techStack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="inline-flex items-center rounded-md border border-cyan-500/30 print:border-gray-400 bg-cyan-500/10 print:bg-white px-2 py-0.5 text-[11px] font-semibold text-cyan-200 print:text-black"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
 
-                <div className="flex items-center gap-2 text-xs font-semibold text-cyan-400 print:text-blue-700 pl-3 pt-0.5">
+                <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-cyan-400 print:text-blue-700 pt-0.5">
                   <strong className="text-slate-300 print:text-black">Links: </strong>
                   {proj.live && (
                     <a
@@ -323,20 +376,25 @@ const Resume = () => {
                   )}
                 </div>
 
-                <ul className="mt-1 list-disc list-inside text-xs sm:text-sm text-slate-300 print:text-gray-800 space-y-0.5 pl-3">
-                  {proj.bullets.map((bullet, idx) => (
-                    <li key={idx} className="leading-relaxed">
-                      {bullet}
-                    </li>
-                  ))}
-                </ul>
+                <div className="pt-0.5">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-cyan-400 print:text-blue-700 mb-1">
+                    Key Features
+                  </p>
+                  <ul className="list-disc list-inside text-xs sm:text-sm text-slate-300 print:text-gray-800 space-y-0.5 pl-1 marker:text-cyan-400 print:marker:text-black">
+                    {proj.keyFeatures.map((feature, idx) => (
+                      <li key={idx} className="leading-relaxed print:leading-snug">
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             ))}
           </div>
         </section>
 
         {/* Section: Education */}
-        <section className="mb-6">
+        <section className="mb-6 print:mb-3">
           <h2 className="text-xs sm:text-sm font-bold text-white print:text-black uppercase tracking-wider border-b border-slate-700 print:border-gray-400 pb-1.5 mb-2.5">
             Education
           </h2>
@@ -349,7 +407,7 @@ const Resume = () => {
         </section>
 
         {/* Section: Extra-Curricular Activities */}
-        <section className="mb-6">
+        <section className="mb-6 print:mb-3">
           <h2 className="text-xs sm:text-sm font-bold text-white print:text-black uppercase tracking-wider border-b border-slate-700 print:border-gray-400 pb-1.5 mb-2.5">
             Extra-Curricular Activities
           </h2>
@@ -367,7 +425,7 @@ const Resume = () => {
         </section>
 
         {/* Section: Languages */}
-        <section className="mb-6">
+        <section className="mb-6 print:mb-3">
           <h2 className="text-xs sm:text-sm font-bold text-white print:text-black uppercase tracking-wider border-b border-slate-700 print:border-gray-400 pb-1.5 mb-2.5">
             Languages
           </h2>

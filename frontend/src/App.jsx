@@ -10,7 +10,7 @@ function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="min-h-screen bg-[#0a0f1d] text-slate-100 flex flex-col justify-between selection:bg-cyan-500/25 selection:text-cyan-200">
+      <div className="min-h-screen bg-[#0a0f1d] print:bg-white text-slate-100 print:text-black flex flex-col justify-between selection:bg-cyan-500/25 selection:text-cyan-200">
         <Navbar />
         <div className="flex-grow">
           <Routes>

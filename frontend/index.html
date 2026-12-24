@@ -22,6 +22,19 @@
     <meta name="author" content="Md. Yousuf Ali" />
     <meta name="theme-color" content="#0a0f1d" />
 
+    <!-- Apply saved theme before first paint (prevents theme flash). Dark is the default. -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("theme") === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+            var m = document.querySelector('meta[name="theme-color"]');
+            if (m) m.setAttribute("content", "#f4f7fb");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Md. Yousuf Ali | Full-Stack Web Developer" />

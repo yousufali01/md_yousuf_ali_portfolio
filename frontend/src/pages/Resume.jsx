@@ -23,8 +23,24 @@ const Resume = () => {
 
   const resumeProjects = [
     {
+      id: "pixelmart",
+      title: "1. PixelMart — Digital Product Marketplace",
+      description:
+        "A full-stack digital product marketplace where users can explore, purchase, and sell digital products.",
+      techStack:
+        "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Mongoose, Better Auth, JWT, Stripe",
+      live: "https://pixelmartclient.vercel.app/",
+      client: "https://github.com/yousufali01/pixelmart-client",
+      server: "https://github.com/yousufali01/pixelmart-server",
+      bullets: [
+        "Built buyer, seller, and admin roles with authentication and dedicated dashboards.",
+        "Implemented product management and product reviews.",
+        "Integrated Stripe for payments.",
+      ],
+    },
+    {
       id: "wedplan",
-      title: "1. WedPlan — Wedding Planning & Vendor Management Platform",
+      title: "2. WedPlan — Wedding Planning & Vendor Management Platform",
       description:
         "A full-stack wedding planning platform that helps couples explore services, view vendor portfolios, and manage bookings.",
       techStack:
@@ -41,7 +57,7 @@ const Resume = () => {
     },
     {
       id: "booknook",
-      title: "2. BookNook — Online Library Management Platform",
+      title: "3. BookNook — Online Library Management Platform",
       description:
         "A full-stack library platform that helps readers explore books, view book information and manage borrowing activity.",
       techStack:
@@ -57,7 +73,7 @@ const Resume = () => {
     },
     {
       id: "bazar-dor",
-      title: "3. Bazar-Dor — E-commerce Web Application",
+      title: "4. Bazar-Dor — E-commerce Web Application",
       description:
         "An e-commerce application featuring category-based product discovery and API-driven product listings.",
       techStack:
@@ -86,7 +102,7 @@ const Resume = () => {
           {/* Download Original PDF Button */}
           <a
             href={profileData.contact.resumePdfUrl}
-            download="Md_Yousuf_Ali_Resume_Updated.pdf"
+            download="Md_Yousuf_Ali_Resume.pdf"
             className="inline-flex items-center gap-2 text-sm font-bold text-slate-200 bg-slate-900 hover:bg-slate-800 border border-cyan-500/50 hover:border-cyan-400 px-5 py-2.5 rounded-xl shadow-md transition-all cursor-pointer"
           >
             <HiDownload className="text-lg text-cyan-400" />
@@ -368,7 +384,7 @@ const Resume = () => {
           </p>
           <a
             href={profileData.contact.resumePdfUrl}
-            download="Md_Yousuf_Ali_Resume_Updated.pdf"
+            download="Md_Yousuf_Ali_Resume.pdf"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold px-6 py-2.5 rounded-xl text-sm transition shadow-lg shadow-cyan-500/20"
           >
             <HiDownload className="text-lg" />

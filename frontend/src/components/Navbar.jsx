@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { HiMenuAlt3, HiX, HiDocumentText } from "react-icons/hi";
+import { HiMenuAlt3, HiX, HiDocumentText, HiSun, HiMoon } from "react-icons/hi";
 import { FaGithub } from "react-icons/fa";
 import profileData from "../data/profile";
 
@@ -15,8 +15,12 @@ const navLinks = [
   { name: "Contact", id: "contact" },
 ];
 
+const getInitialTheme = () =>
+  document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [theme, setTheme] = useState(getInitialTheme);
   const [active, setActive] = useState("home");
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
@@ -49,6 +53,36 @@ const Navbar = () => {
   }, [isHomePage]);
 
   const closeMenu = () => setMenuOpen(false);
+
+  const toggleTheme = () => {
+    const next = theme === "light" ? "dark" : "light";
+    setTheme(next);
+    if (next === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+    }
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", next === "light" ? "#f4f7fb" : "#0a0f1d");
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      /* storage unavailable */
+    }
+  };
+
+  const themeToggle = (extraClass = "") => (
+    <button
+      type="button"
+      onClick={toggleTheme}
+      aria-label={theme === "light" ? "Switch to dark theme" : "Switch to light theme"}
+      title={theme === "light" ? "Switch to dark theme" : "Switch to light theme"}
+      className={`p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white hover:border-slate-700 transition focus:outline-none focus:ring-2 focus:ring-cyan-500 ${extraClass}`}
+    >
+      {theme === "light" ? <HiMoon className="text-lg" /> : <HiSun className="text-lg" />}
+    </button>
+  );
 
   return (
     <header
@@ -108,6 +142,8 @@ const Navbar = () => {
 
         {/* Desktop Right CTAs */}
         <div className="hidden sm:flex items-center gap-3">
+          {themeToggle()}
+
           <a
             href={profileData.contact.github}
             target="_blank"
@@ -120,7 +156,7 @@ const Navbar = () => {
 
           <a
             href={profileData.contact.resumePdfUrl}
-            download="Md_Yousuf_Ali_Resume_Updated.pdf"
+            download="Md_Yousuf_Ali_Resume.pdf"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:from-cyan-400 hover:to-blue-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold shadow-md shadow-cyan-500/20 hover:shadow-cyan-500/30 transition-all duration-300 transform hover:-translate-y-0.5"
           >
             <HiDocumentText className="text-lg" />
@@ -128,15 +164,18 @@ const Navbar = () => {
           </a>
         </div>
 
-        {/* Mobile Hamburger Button */}
+        {/* Mobile: theme toggle (below sm) + Hamburger Button */}
+        <div className="flex items-center gap-2 lg:hidden">
+          {themeToggle("sm:hidden")}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label={menuOpen ? "Close menu" : "Open navigation menu"}
           aria-expanded={menuOpen}
-          className="lg:hidden text-2xl text-slate-300 hover:text-white p-2 rounded-xl bg-slate-900/80 border border-slate-800 transition focus:outline-none focus:ring-2 focus:ring-cyan-500"
+          className="text-2xl text-slate-300 hover:text-white p-2 rounded-xl bg-slate-900/80 border border-slate-800 transition focus:outline-none focus:ring-2 focus:ring-cyan-500"
         >
           {menuOpen ? <HiX /> : <HiMenuAlt3 />}
         </button>
+        </div>
       </nav>
 
       {/* Mobile Menu Drawer */}
@@ -171,7 +210,7 @@ const Navbar = () => {
           <li className="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row gap-3">
             <a
               href={profileData.contact.resumePdfUrl}
-              download="Md_Yousuf_Ali_Resume_Updated.pdf"
+              download="Md_Yousuf_Ali_Resume.pdf"
               onClick={closeMenu}
               className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-cyan-500 to-blue-600 text-white py-2.5 rounded-xl text-sm font-semibold shadow-md transition"
             >

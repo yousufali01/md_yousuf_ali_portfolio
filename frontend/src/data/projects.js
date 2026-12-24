@@ -4,8 +4,50 @@ import fitlogImg from "../assets/projects/fitlog.svg";
 import banglaNews24Img from "../assets/projects/bangla-news-24.png";
 import wedplanImg from "../assets/projects/wedplan.png";
 import sinoverseImg from "../assets/projects/sinoverse.png";
+import pixelmartImg from "../assets/projects/pixelmart.svg";
 
 export const projects = [
+  {
+    id: 8,
+    slug: "pixelmart",
+    title: "PixelMart — Digital Product Marketplace",
+    subtitle: "Full-Stack Marketplace to Explore, Buy & Sell Digital Products",
+    category: "Full-Stack Web Application",
+    featured: true,
+    image: pixelmartImg,
+    live: "https://pixelmartclient.vercel.app/",
+    liveVerified: true,
+    github: "https://github.com/yousufali01/pixelmart-client",
+    githubClient: "https://github.com/yousufali01/pixelmart-client",
+    githubServer: "https://github.com/yousufali01/pixelmart-server",
+    githubVerified: true,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "Better Auth",
+      "JWT",
+      "Stripe"
+    ],
+    purpose:
+      "Gives creators a place to sell digital products and gives buyers a single place to explore and purchase them, with separate buyer, seller, and admin experiences.",
+    targetUsers:
+      "Buyers looking for digital products, independent sellers and creators, and marketplace administrators.",
+    description:
+      "A full-stack digital product marketplace where users can explore, purchase, and sell digital products. Features include buyer, seller, and admin roles, authentication, product management, dashboards, reviews, and Stripe payment integration.",
+    keyFeatures: [
+      "Explore and purchase digital products as a buyer",
+      "Sell digital products with seller-side product management",
+      "Separate buyer, seller, and admin roles with dedicated dashboards",
+      "Authentication with Better Auth and JWT",
+      "Product reviews",
+      "Stripe payment integration"
+    ]
+  },
   {
     id: 1,
     slug: "silent-talk",
@@ -331,5 +373,13 @@ export const projects = [
     ]
   }
 ];
+
+// Display order: featured projects first, remaining projects keep their existing order.
+const displayOrder = ["pixelmart", "wedplan", "booknook", "bazar-dor", "silent-talk"];
+const rank = (p) => {
+  const i = displayOrder.indexOf(p.slug);
+  return i === -1 ? displayOrder.length : i;
+};
+projects.sort((a, b) => rank(a) - rank(b)); // Array.sort is stable
 
 export default projects;

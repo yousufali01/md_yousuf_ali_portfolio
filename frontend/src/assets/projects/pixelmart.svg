@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0a1f" />
+      <stop offset="55%" stop-color="#14103a" />
+      <stop offset="100%" stop-color="#090818" />
+    </linearGradient>
+    <linearGradient id="pm-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b6cff" />
+      <stop offset="100%" stop-color="#5b2fff" />
+    </linearGradient>
+    <linearGradient id="pm-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d1850" />
+      <stop offset="100%" stop-color="#120f33" />
+    </linearGradient>
+    <radialGradient id="pm-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6d4aff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#6d4aff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#pm-bg)" />
+  <circle cx="900" cy="140" r="340" fill="url(#pm-glow)" />
+  <circle cx="160" cy="600" r="260" fill="url(#pm-glow)" opacity="0.6" />
+
+  <!-- Browser window -->
+  <rect x="70" y="60" width="1060" height="555" rx="22" fill="#0f0c2b" stroke="#2c2670" stroke-width="2" />
+  <rect x="70" y="60" width="1060" height="56" rx="22" fill="#171340" />
+  <rect x="70" y="94" width="1060" height="22" fill="#171340" />
+  <circle cx="106" cy="88" r="7" fill="#ff5f57" /><circle cx="130" cy="88" r="7" fill="#febc2e" /><circle cx="154" cy="88" r="7" fill="#28c840" />
+  <rect x="380" y="74" width="440" height="28" rx="14" fill="#0f0c2b" />
+  <text x="600" y="93" text-anchor="middle" font-family="monospace" font-size="14" fill="#8b86c9">pixelmartclient.vercel.app</text>
+
+  <!-- Logo mark -->
+  <g transform="translate(120 150)">
+    <rect x="0" y="22" width="14" height="14" rx="3" fill="#7a5cff" />
+    <rect x="18" y="4" width="14" height="14" rx="3" fill="#6a4bff" />
+    <rect x="18" y="40" width="14" height="14" rx="3" fill="#5b3be0" />
+    <rect x="36" y="22" width="14" height="14" rx="3" fill="#2ee6a6" />
+    <path d="M70 18 L112 -6 L154 18 L112 42 Z" fill="url(#pm-violet)" />
+    <path d="M70 18 L112 42 L112 92 L70 68 Z" fill="#241d6a" />
+    <path d="M154 18 L112 42 L112 92 L154 68 Z" fill="#4527c9" />
+    <text x="176" y="62" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff">Pixel<tspan fill="#8b6cff">Mart</tspan></text>
+  </g>
+
+  <!-- Hero text -->
+  <text x="120" y="308" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="800" fill="#ffffff">Ship Faster with</text>
+  <text x="120" y="356" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="800" fill="url(#pm-violet)">Premium Digital Products</text>
+  <text x="120" y="412" font-family="Inter, Arial, sans-serif" font-size="19" fill="#a7a2d8">UI kits, Next.js templates, 3D assets &amp; design systems.</text>
+  <rect x="120" y="440" width="190" height="52" rx="14" fill="url(#pm-violet)" />
+  <text x="215" y="473" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff">Explore Products</text>
+  <rect x="326" y="440" width="170" height="52" rx="14" fill="none" stroke="#4a41a8" stroke-width="2" />
+  <text x="411" y="473" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#cfcbff">Start Selling</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="120" y="530" width="120" height="34" rx="17" fill="#1a1650" stroke="#3a3290" /><text x="180" y="552" text-anchor="middle" fill="#cfcbff">Buyer</text>
+    <rect x="252" y="530" width="120" height="34" rx="17" fill="#1a1650" stroke="#3a3290" /><text x="312" y="552" text-anchor="middle" fill="#cfcbff">Seller</text>
+    <rect x="384" y="530" width="120" height="34" rx="17" fill="#1a1650" stroke="#3a3290" /><text x="444" y="552" text-anchor="middle" fill="#cfcbff">Admin</text>
+  </g>
+
+  <!-- Product cards -->
+  <g font-family="Inter, Arial, sans-serif">
+    <g transform="translate(620 150)">
+      <rect width="230" height="300" rx="18" fill="url(#pm-card)" stroke="#2f2a7a" />
+      <rect x="14" y="14" width="202" height="150" rx="12" fill="url(#pm-violet)" />
+      <rect x="70" y="52" width="90" height="74" rx="14" fill="#ffffff" opacity="0.18" />
+      <circle cx="115" cy="89" r="22" fill="#ffffff" opacity="0.35" />
+      <text x="16" y="196" font-size="17" font-weight="700" fill="#fff">Prism 3D Icons Pack</text>
+      <text x="16" y="220" font-size="13" fill="#8f8ac4">PixelForge Studio</text>
+      <text x="16" y="264" font-size="22" font-weight="800" fill="#2ee6a6">$39</text>
+      <text x="214" y="264" text-anchor="end" font-size="14" fill="#fbbf24">★ 4.8</text>
+    </g>
+    <g transform="translate(870 190)">
+      <rect width="230" height="300" rx="18" fill="url(#pm-card)" stroke="#2f2a7a" />
+      <rect x="14" y="14" width="202" height="150" rx="12" fill="#1f1a5c" />
+      <rect x="30" y="34" width="170" height="14" rx="5" fill="#4527c9" />
+      <rect x="30" y="60" width="110" height="10" rx="5" fill="#33298f" />
+      <rect x="30" y="90" width="80" height="56" rx="8" fill="#5b3be0" />
+      <rect x="120" y="90" width="80" height="56" rx="8" fill="#2ee6a6" opacity="0.85" />
+      <text x="16" y="196" font-size="17" font-weight="700" fill="#fff">SaaS Dashboard Kit</text>
+      <text x="16" y="220" font-size="13" fill="#8f8ac4">Next.js Template</text>
+      <text x="16" y="264" font-size="22" font-weight="800" fill="#2ee6a6">$49</text>
+      <text x="214" y="264" text-anchor="end" font-size="14" fill="#fbbf24">★ 4.9</text>
+    </g>
+  </g>
+  <rect x="620" y="480" width="230" height="110" rx="18" fill="#171340" stroke="#2f2a7a" />
+  <text x="640" y="516" font-family="Inter, Arial, sans-serif" font-size="14" fill="#8f8ac4">Stripe Checkout</text>
+  <text x="640" y="556" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#fff">Secure payments</text>
+  <rect x="640" y="568" width="60" height="6" rx="3" fill="#2ee6a6" />
+</svg>

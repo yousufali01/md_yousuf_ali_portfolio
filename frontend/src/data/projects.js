@@ -4,7 +4,6 @@ import fitlogImg from "../assets/projects/fitlog.svg";
 import banglaNews24Img from "../assets/projects/bangla-news-24.png";
 import wedplanImg from "../assets/projects/wedplan.png";
 import sinoverseImg from "../assets/projects/sinoverse.png";
-import pixelmartImg from "../assets/projects/pixelmart.svg";
 
 export const projects = [
   {
@@ -14,7 +13,7 @@ export const projects = [
     subtitle: "Full-Stack Marketplace to Explore, Buy & Sell Digital Products",
     category: "Full-Stack Web Application",
     featured: true,
-    image: pixelmartImg,
+    image: "/projects/Pixelmart.png",
     live: "https://pixelmartclient.vercel.app/",
     liveVerified: true,
     github: "https://github.com/yousufali01/pixelmart-client",

@@ -23,7 +23,7 @@ const Projects = () => {
       </div>
 
       {/* Projects Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {projects.map((project) => (
           <div
             key={project.id}
@@ -112,10 +112,10 @@ const Projects = () => {
               </div>
 
               {/* Card Footer Actions */}
-              <div className="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-2">
+              <div className="pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2">
                 <Link
                   to={`/projects/${project.slug || project.id}`}
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-400 hover:text-cyan-300 transition group/link"
+                  className="inline-flex items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-cyan-400 hover:text-cyan-300 transition group/link"
                 >
                   <span>View Details</span>
                   <HiArrowRight className="text-sm group-hover/link:translate-x-1 transition-transform" />
@@ -168,7 +168,7 @@ const Projects = () => {
                       target="_blank"
                       rel="noreferrer"
                       aria-label={`${project.title} Live Demo`}
-                      className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white transition shadow-sm"
+                      className="inline-flex items-center gap-1 whitespace-nowrap px-3 py-1.5 text-xs font-semibold rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white transition shadow-sm"
                     >
                       <span>Live Demo</span>
                       <HiExternalLink className="text-sm" />

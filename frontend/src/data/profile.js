@@ -75,7 +75,7 @@ export const profileData = {
     portfolio: "https://mdyousufaliportfolio.vercel.app/",
     facebook: "https://www.facebook.com/md.yousuf.ali.102868",
     instagram: "https://www.instagram.com/yousuf__o__ali?mdxt=MXhwcnhrdHJ3bjRxaA%3D%3D&utm_source=qr",
-    resumePdfUrl: "/Md_Yousuf_Ali_Resume.pdf",
+    resumePdfUrl: "/Md_Yousuf_Ali_Resume.pdf?v=20261224",
     resumeViewUrl: "/resume"
   },
 
